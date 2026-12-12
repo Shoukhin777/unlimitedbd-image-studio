@@ -1,0 +1,18 @@
+# UnlimitedBD Image Studio
+
+> Validate an operator-reviewed ComfyUI API workflow template and create deterministic prompt/seed variations as separate JSON job records.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Reviewed API-format graph and exact node input selectors for text and seed, plus bounded variation list.
+
+Outputs: Independent ComfyUI prompt request bodies with deterministic IDs and no network submission.
+
+Limits: Does not run image generation or certify custom nodes. Operator reviews the entire workflow and model license. No arbitrary input path changes or image assets. GPU usage is not initiated.

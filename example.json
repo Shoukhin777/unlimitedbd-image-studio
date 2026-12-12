@@ -1,0 +1,28 @@
+{
+  "workflow": {
+    "1": {
+      "class_type": "CLIPTextEncode",
+      "inputs": {
+        "text": "Example"
+      }
+    },
+    "2": {
+      "class_type": "KSampler",
+      "inputs": {
+        "seed": 1
+      }
+    }
+  },
+  "text_node": "1",
+  "seed_node": "2",
+  "variations": [
+    {
+      "prompt": "A geometric cube",
+      "seed": 42
+    },
+    {
+      "prompt": "A geometric sphere",
+      "seed": 43
+    }
+  ]
+}
